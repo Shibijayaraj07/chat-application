@@ -1,0 +1,137 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shibi Chat App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Socket.IO -->
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fa-solid fa-comments"></i>
+                <h2>Chat App</h2>
+            </div>
+
+            <div class="online-users">
+
+                <h3>
+                    <i class="fa-solid fa-user-group"></i>
+                    Online Users
+                </h3>
+
+                <ul id="users">
+                    <!-- Users will appear here -->
+                </ul>
+
+            </div>
+
+        </aside>
+
+        <!-- Chat Area -->
+
+        <main class="chat-area">
+
+            <!-- Header -->
+
+            <header class="chat-header">
+
+                <div class="header-left">
+
+                    <i class="fa-solid fa-circle online"></i>
+
+                    <h2>Global Chat Room</h2>
+
+                </div>
+
+                <button id="leaveBtn">
+                    Leave
+                </button>
+
+            </header>
+
+            <!-- Messages -->
+
+            <div id="chat-box">
+
+                <!-- Messages will appear here -->
+
+            </div>
+
+            <!-- Typing -->
+
+            <p id="typing"></p>
+
+            <!-- Message Form -->
+
+            <form id="message-form">
+
+                <input
+                    type="text"
+                    id="message"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                    required>
+
+                <button type="submit">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+            </form>
+
+        </main>
+
+    </div>
+
+    <!-- Username Popup -->
+
+    <div class="popup" id="popup">
+
+        <div class="popup-content">
+
+            <h2>Welcome 👋</h2>
+
+            <p>Enter your username to join the chat.</p>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter Username">
+
+            <button id="joinBtn">
+                Join Chat
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
